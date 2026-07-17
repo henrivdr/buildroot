@@ -44,7 +44,7 @@ HOST_PYTHON3_CONF_OPTS += \
 # This is needed because libpython may be installed at the same time that
 # python is called.
 HOST_PYTHON3_CONF_ENV += \
-	LDFLAGS="$(HOST_LDFLAGS) -Wl,--enable-new-dtags" \
+	LDFLAGS="$(HOST_LDFLAGS) -Wl,--enable-new-dtags -flto=auto" \
 	py_cv_module_unicodedata=yes \
 	py_cv_module__codecs_cn=n/a \
 	py_cv_module__codecs_hk=n/a \
@@ -145,6 +145,15 @@ PYTHON3_CONF_ENV += \
 	py_cv_module__ssl=n/a
 endif
 
+ifeq ($(BR2_ENABLE_LTO),y)
+PYTHON3_CONF_OPTS += --with-lto
+HOST_PYTHON3_CONF_OPTS += --with-lto
+endif
+
+# This should be beneficial to all architectures.
+# used PYTHON3_CONF_ENV += ac_cv_computed_gotos=yes instead
+# PYTHON3_CONF_OPTS += --with-computed-gotos
+
 ifneq ($(BR2_PACKAGE_PYTHON3_CODECSCJK),y)
 PYTHON3_CONF_ENV += \
 	py_cv_module__codecs_cn=n/a \
@@ -203,13 +212,22 @@ PYTHON3_CONF_ENV += ac_cv_big_endian_double=yes
 endif
 
 PYTHON3_CFLAGS = $(TARGET_CFLAGS)
+PYTHON3_LDFLAGS = $(TARGET_LDFLAGS)
+
+# Target-specific tweaks for standard MIPS little-endian runtimes
+ifeq ($(BR2_mipsel),y)
+PYTHON3_CFLAGS += -fPIC -ftls-model=global-dynamic -DNDEBUG
+PYTHON3_LDFLAGS += -flto=auto -fPIC -ftls-model=global-dynamic
+endif
 
 ifeq ($(BR2_TOOLCHAIN_HAS_GCC_BUG_81426),y)
 PYTHON3_CFLAGS += -O0
 endif
 
 PYTHON3_CONF_ENV += \
-	CFLAGS="$(PYTHON3_CFLAGS)"
+	CFLAGS="$(PYTHON3_CFLAGS)" \
+	LDFLAGS="$(PYTHON3_LDFLAGS)" \
+	ac_cv_computed_gotos=yes
 
 ifeq ($(BR2_PACKAGE_GETTEXT_PROVIDES_LIBINTL),y)
 PYTHON3_DEPENDENCIES += gettext

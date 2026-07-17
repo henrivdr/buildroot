@@ -1,0 +1,5 @@
+# md5, sha256 from https://pypi.org/pypi/streaming_form_data/json
+md5  f5ebc217c67828601301b928346a044f  streaming_form_data-1.19.1.tar.gz
+sha256  8172dd509a42ac0d1033deb1d13acb68f0cbae7e1492257d13af0922bdc4dd9b  streaming_form_data-1.19.1.tar.gz
+# Locally computed sha256 checksums
+sha256  9ac007e806bd7199cf3158adff83a16351ae85c46373c3533a98b961975103f2  LICENSE

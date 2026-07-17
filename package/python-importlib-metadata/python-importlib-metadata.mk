@@ -1,0 +1,10 @@
+PYTHON_IMPORTLIB_METADATA_VERSION = 8.7.1
+PYTHON_IMPORTLIB_METADATA_SOURCE = importlib_metadata-$(PYTHON_IMPORTLIB_METADATA_VERSION).tar.gz
+PYTHON_IMPORTLIB_METADATA_SITE =  https://files.pythonhosted.org/packages/f3/49/3b30cad09e7771a4982d9975a8cbf64f00d4a1ececb53297f1d9a7be1b10
+PYTHON_IMPORTLIB_METADATA_SETUP_TYPE = setuptools
+PYTHON_IMPORTLIB_METADATA_LICENSE = Apache-2.0
+PYTHON_IMPORTLIB_METADATA_DEPENDENCIES = \
+	host-python-coherent-licensed \
+	host-python-setuptools-scm
+
+$(eval $(python-package))

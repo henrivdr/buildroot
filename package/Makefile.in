@@ -455,6 +455,11 @@ else ifeq ($(BR2_SHARED_STATIC_LIBS),y)
 SHARED_STATIC_LIBS_OPTS = --enable-static --enable-shared
 endif
 
+# Globally optimize toolchains targeting the interaptiv pipeline profile
+ifeq ($(BR2_mips_interaptiv),y)
+TARGET_CFLAGS += -O3 -mabs=2008 -mfp64 -ffp-contract=fast -pipe -fomit-frame-pointer -mno-branch-likely -mno-micromips
+endif
+
 # Used by our binutils patches.
 export BR_COMPILER_PARANOID_UNSAFE_PATH=enabled
 

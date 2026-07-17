@@ -1,0 +1,5 @@
+# md5, sha256 from https://pypi.org/pypi/tzdata/json
+md5  d704e5e11179b2ba75ec706dcc77276e  tzdata-2026.3.tar.gz
+sha256  4a1518b8993086a7982523e071643f3c0e5f213e75b21318e78bcabfff9d1415  tzdata-2026.3.tar.gz
+# Locally computed sha256 checksums
+sha256  df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46  LICENSE

@@ -1,0 +1,6 @@
+# md5, sha256 from https://pypi.org/pypi/ldap3/json
+md5  12bbef3ec3dac315a9768eb0c2e4b4ee  ldap3-2.9.1.tar.gz
+sha256  f3e7fc4718e3f09dda568b57100095e0ce58633bcabbed8667ce3f8fbaa4229f  ldap3-2.9.1.tar.gz
+# Locally computed sha256 checksums
+sha256  5d7e57549f226a6d8f03b5095b7ba8dfb2ffc7e5fa79220fe65a3854c77159b0  LICENSE.txt
+sha256  996f83a099a509bf1d561787dd68130574fa691a0f20f73c1385a71d6c6942d5  COPYING.txt

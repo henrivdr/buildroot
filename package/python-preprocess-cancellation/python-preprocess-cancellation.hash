@@ -1,0 +1,5 @@
+# md5, sha256 from https://pypi.org/pypi/preprocess-cancellation/json
+md5  65fab3b46964af854cf5230520e1fba2  preprocess_cancellation-0.2.1.tar.gz
+sha256  e2f1224e1ba1603bdfdbf6937caaf91082dc849e5122e80a5328aa999433ce79  preprocess_cancellation-0.2.1.tar.gz
+# Locally computed sha256 checksums
+sha256  3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986  LICENSE

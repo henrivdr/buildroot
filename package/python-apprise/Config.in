@@ -1,0 +1,16 @@
+config BR2_PACKAGE_PYTHON_APPRISE
+	bool "python-apprise"
+	select BR2_PACKAGE_PYTHON_CERTIFI # runtime
+	select BR2_PACKAGE_PYTHON_CLICK # runtime
+	select BR2_PACKAGE_PYTHON_MARKDOWN # runtime
+	select BR2_PACKAGE_PYTHON_PYYAML # runtime
+	select BR2_PACKAGE_PYTHON_REQUESTS # runtime
+	select BR2_PACKAGE_PYTHON_REQUESTS_OAUTHLIB # runtime
+	select BR2_PACKAGE_PYTHON_TZDATA # runtime
+	select BR2_PACKAGE_PYTHON_BABEL # runtime
+	help
+	  Push Notifications that work with just about every
+	  platform!.
+
+	  https://appriseit.com
+

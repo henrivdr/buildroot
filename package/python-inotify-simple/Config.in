@@ -1,0 +1,4 @@
+config BR2_PACKAGE_PYTHON_INOTIFY_SIMPLE
+	bool "python-inotify-simple"
+	help
+	  A simple wrapper around inotify.

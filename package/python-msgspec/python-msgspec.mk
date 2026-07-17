@@ -1,0 +1,7 @@
+PYTHON_MSGSPEC_VERSION = 0.21.1
+PYTHON_MSGSPEC_SOURCE = msgspec-$(PYTHON_MSGSPEC_VERSION).tar.gz
+PYTHON_MSGSPEC_SITE = https://files.pythonhosted.org/packages/e3/60/f79b9b013a16fa3a58350c9295ddc6789f2e335f36ea61ed10a21b215364
+PYTHON_MSGSPEC_SETUP_TYPE = setuptools
+PYTHON_MSGSPEC_LICENSE = Apache-2.0
+
+$(eval $(python-package))

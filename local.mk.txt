@@ -1,0 +1,12 @@
+
+# Target Python rules with explicit MIPS Link-Time PIC/TLS enforcement
+PYTHON3_CONF_OPTS += --with-lto
+PYTHON3_CONF_ENV += \
+    CFLAGS="$(TARGET_CFLAGS) -O3 -fPIC -ftls-model=global-dynamic" \
+    LDFLAGS="$(TARGET_LDFLAGS) -flto=auto -fPIC -ftls-model=global-dynamic"
+
+# Host Python rules (for your PC)
+HOST_PYTHON3_CONF_OPTS += --with-lto
+HOST_PYTHON3_CONF_ENV += \
+    LDFLAGS="$(HOST_LDFLAGS) -flto=auto"
+

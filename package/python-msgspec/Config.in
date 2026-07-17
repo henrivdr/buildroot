@@ -1,0 +1,4 @@
+config BR2_PACKAGE_PYTHON_MSGSPEC
+	bool "python-msgspec"
+	help
+	  A fast serialization and validation library.

@@ -1,0 +1,8 @@
+config BR2_PACKAGE_KLIPPER_CHELPER
+	bool "klipper-chelper"
+	depends on BR2_PACKAGE_PYTHON3
+	help
+	  The high-performance C math acceleration engine (c_helper.so)
+	  used by the Klipper 3D printer host software.
+
+	  https://github.com
